@@ -335,6 +335,78 @@ var PROJECTS = {
   /* ── Tech ───────────────────────────────────────────────────── */
   tech: [
     {
+      slug: 'dragon-banking',
+      title: 'Spine & Tail Banking',
+      genre: 'Animation Rigging',
+      studio: 'Dragon Tale',
+      desc: 'Procedural spine and tail banking for a quadruped. The body bends into turns instead of pivoting as one rigid block.',
+      thumbnail: 'assets/videos/dragon-banking-on.jpg',
+      links: [
+        { url: 'assets/videos/dragon-banking-on.mp4', label: 'Watch Clip', type: 'link' },
+        { url: 'https://play.google.com/store/apps/details?id=com.tsl.dragontale', label: 'Play Store' }
+      ]
+    },
+    {
+      slug: 'dragon-grass',
+      title: 'Interactable Grass',
+      genre: 'Gameplay',
+      studio: 'Dragon Tale',
+      desc: 'Grass reacts to the dragon, bending away as it moves through.',
+      thumbnail: 'assets/videos/dragon-grass.jpg',
+      links: [
+        { url: 'assets/videos/dragon-grass.mp4', label: 'Watch Clip', type: 'link' },
+        { url: 'https://play.google.com/store/apps/details?id=com.tsl.dragontale', label: 'Play Store' }
+      ]
+    },
+    {
+      slug: 'topple-voxel-viewer',
+      title: 'Voxel Model Viewer',
+      genre: 'Editor Tool',
+      studio: 'Topple Loop',
+      desc: 'Custom editor window to inspect voxel models and recolor whole color zones from the palette.',
+      thumbnail: 'assets/videos/topple-voxel-viewer.jpg',
+      links: [
+        { url: 'assets/videos/topple-voxel-viewer.mp4', label: 'Watch Clip', type: 'link' },
+        { url: 'https://play.google.com/store/apps/details?id=com.tsl.toppleLoop', label: 'Play Store' }
+      ]
+    },
+    {
+      slug: 'topple-vehicle-grid',
+      title: 'Vehicle Grid Editor',
+      genre: 'Level Editor',
+      studio: 'Topple Loop',
+      desc: 'Custom inspector to build vehicle layouts: drag-to-swap slots, set colors and capacity, validated live.',
+      thumbnail: 'assets/videos/topple-vehicle-grid.jpg',
+      links: [
+        { url: 'assets/videos/topple-vehicle-grid.mp4', label: 'Watch Clip', type: 'link' },
+        { url: 'https://play.google.com/store/apps/details?id=com.tsl.toppleLoop', label: 'Play Store' }
+      ]
+    },
+    {
+      slug: 'topple-platform-paint',
+      title: 'Platform Paint Tool',
+      genre: 'Level Editor',
+      studio: 'Topple Loop',
+      desc: 'Scene-view painter for the dual-grid platform. Paint and erase cells while the slab re-meshes live.',
+      thumbnail: 'assets/videos/topple-platform-paint.jpg',
+      links: [
+        { url: 'assets/videos/topple-platform-paint.mp4', label: 'Watch Clip', type: 'link' },
+        { url: 'https://play.google.com/store/apps/details?id=com.tsl.toppleLoop', label: 'Play Store' }
+      ]
+    },
+    {
+      slug: 'desert-cash-stack',
+      title: 'Cash Stack Grid',
+      genre: 'Editor Tool',
+      studio: 'Desert Fury',
+      desc: 'Custom editor tool for cash stacks. The pile re-forms live as columns, spacing, depth and capacity change.',
+      thumbnail: 'assets/videos/desert-cash-stack.jpg',
+      links: [
+        { url: 'assets/videos/desert-cash-stack.mp4', label: 'Watch Clip', type: 'link' },
+        { url: 'https://play.google.com/store/apps/details?id=com.tsl.desertfury', label: 'Play Store' }
+      ]
+    },
+    {
       slug: 'modular-ui',
       title: 'Modular UI System',
       genre: 'UI System',
