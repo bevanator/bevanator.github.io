@@ -116,8 +116,10 @@ var PROJECTS = {
       studio: 'Trifecta Games',
       desc: 'Build your dream shop, serve customers, and defend it from waves of enemies.',
       thumbnail: 'assets/images/IdleMerchant.png',
-      primaryUrl: 'https://rimonakhter.itch.io/idle-merchant',
-      primaryLabel: 'Play on itch.io'
+      links: [
+        { url: 'https://rimonakhter.itch.io/idle-merchant', label: 'Play on itch.io' },
+        { url: 'https://apps.apple.com/us/app/idle-merchant-business-tycoon/id6767310479', label: 'App Store' }
+      ]
     },
     {
       slug: 'rescue-cop',
