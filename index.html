@@ -609,8 +609,8 @@
       display: grid;
       grid-template-columns: repeat(4, 1fr);
       gap: 16px;
-      margin-top: 56px;
     }
+    .showcase-grid-lg { grid-template-columns: repeat(2, 1fr); }
     .showcase-item.wide { grid-column: span 2; }
     @media (max-width: 900px) {
       .showcase-grid { grid-template-columns: repeat(2, 1fr); }
@@ -618,6 +618,21 @@
     }
     @media (max-width: 480px) {
       .showcase-grid { grid-template-columns: 1fr; }
+    }
+
+    .showcase-group { margin-top: 56px; }
+    .showcase-group + .showcase-group {
+      margin-top: 64px;
+      padding-top: 40px;
+      border-top: 1px solid var(--border);
+    }
+    .showcase-group-title {
+      font-family: 'Bricolage Grotesque', sans-serif;
+      font-weight: 700;
+      font-size: 1.4rem;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin-bottom: 20px;
     }
 
     .showcase-item {
@@ -1380,7 +1395,9 @@
         <h2 class="section-heading" id="showcase-heading">Systems up close</h2>
       </div>
 
-      <div class="showcase-grid">
+      <div class="showcase-group">
+        <h3 class="showcase-group-title fade-in">Dragon Tale</h3>
+        <div class="showcase-grid">
 
         <article class="showcase-item wide fade-in">
           <div class="showcase-media">
@@ -1395,7 +1412,7 @@
           </div>
           <div class="showcase-body">
             <span class="proj-genre">Dragon Tale · Animation Rigging</span>
-            <h3 class="showcase-title">Spine &amp; Tail Banking</h3>
+            <h4 class="showcase-title">Spine &amp; Tail Banking</h4>
             <p class="showcase-desc">Procedural spine and tail banking for a quadruped. The body bends into turns instead of pivoting as one rigid block.</p>
           </div>
         </article>
@@ -1408,7 +1425,7 @@
           </div>
           <div class="showcase-body">
             <span class="proj-genre">Dragon Tale</span>
-            <h3 class="showcase-title">Interactable Grass</h3>
+            <h4 class="showcase-title">Interactable Grass</h4>
             <p class="showcase-desc">Grass reacts to the dragon, bending away as it moves through.</p>
           </div>
         </article>
@@ -1421,6 +1438,13 @@
           <span class="showcase-cta-btn">Play on Google Play <span aria-hidden="true">›</span></span>
         </a>
 
+        </div>
+      </div>
+
+      <div class="showcase-group">
+        <h3 class="showcase-group-title fade-in">Topple Loop</h3>
+        <div class="showcase-grid showcase-grid-lg">
+
         <article class="showcase-item fade-in">
           <div class="showcase-media">
             <div class="showcase-clip">
@@ -1429,7 +1453,7 @@
           </div>
           <div class="showcase-body">
             <span class="proj-genre">Topple Loop · Editor Tool</span>
-            <h3 class="showcase-title">Voxel Model Viewer</h3>
+            <h4 class="showcase-title">Voxel Model Viewer</h4>
             <p class="showcase-desc">Custom editor window to inspect voxel models and recolor whole color zones from the palette.</p>
           </div>
         </article>
@@ -1442,7 +1466,7 @@
           </div>
           <div class="showcase-body">
             <span class="proj-genre">Topple Loop · Level Editor</span>
-            <h3 class="showcase-title">Vehicle Grid Editor</h3>
+            <h4 class="showcase-title">Vehicle Grid Editor</h4>
             <p class="showcase-desc">Custom inspector to build vehicle layouts: drag-to-swap slots, set colors and capacity, validated live.</p>
           </div>
         </article>
@@ -1455,7 +1479,7 @@
           </div>
           <div class="showcase-body">
             <span class="proj-genre">Topple Loop · Level Editor</span>
-            <h3 class="showcase-title">Platform Paint Tool</h3>
+            <h4 class="showcase-title">Platform Paint Tool</h4>
             <p class="showcase-desc">Scene-view painter for the dual-grid platform. Paint and erase cells while the slab re-meshes live.</p>
           </div>
         </article>
@@ -1468,6 +1492,13 @@
           <span class="showcase-cta-btn">Play on Google Play <span aria-hidden="true">›</span></span>
         </a>
 
+        </div>
+      </div>
+
+      <div class="showcase-group">
+        <h3 class="showcase-group-title fade-in">Desert Fury</h3>
+        <div class="showcase-grid">
+
         <article class="showcase-item fade-in">
           <div class="showcase-media">
             <div class="showcase-clip">
@@ -1476,7 +1507,7 @@
           </div>
           <div class="showcase-body">
             <span class="proj-genre">Desert Fury · Editor Tool</span>
-            <h3 class="showcase-title">Cash Stack Grid</h3>
+            <h4 class="showcase-title">Cash Stack Grid</h4>
             <p class="showcase-desc">Custom editor tool for cash stacks. The pile re-forms live as columns, spacing, depth and capacity change.</p>
           </div>
         </article>
@@ -1489,6 +1520,7 @@
           <span class="showcase-cta-btn">Play on Google Play <span aria-hidden="true">›</span></span>
         </a>
 
+        </div>
       </div>
     </div>
   </section>
