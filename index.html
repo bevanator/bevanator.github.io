@@ -661,6 +661,41 @@
     }
 
     .showcase-body { padding: 20px 22px 22px; }
+
+    .showcase-cta {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      gap: 4px;
+      padding: 48px 24px;
+      text-decoration: none;
+    }
+    .showcase-cta-icon {
+      width: 112px;
+      height: 112px;
+      border-radius: 24px;
+      margin-bottom: 18px;
+      transition: transform 0.25s ease;
+    }
+    .showcase-cta:hover .showcase-cta-icon { transform: scale(1.04); }
+    .showcase-cta .showcase-title { display: block; }
+    .showcase-cta-btn {
+      margin-top: 18px;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 600;
+      font-size: 13px;
+      color: var(--bg);
+      background: var(--text);
+      border-radius: var(--radius-btn);
+      padding: 11px 20px;
+      transition: opacity 0.2s ease;
+    }
+    .showcase-cta:hover .showcase-cta-btn { opacity: 0.88; }
+    @media (prefers-reduced-motion: reduce) {
+      .showcase-cta:hover .showcase-cta-icon { transform: none; }
+    }
     .showcase-title {
       font-family: 'Bricolage Grotesque', sans-serif;
       font-weight: 600;
@@ -1321,6 +1356,14 @@
             <p class="showcase-desc">Grass reacts to the dragon, bending away as it moves through.</p>
           </div>
         </article>
+
+        <a class="showcase-item showcase-cta fade-in" href="https://play.google.com/store/apps/details?id=com.tsl.dragontale" target="_blank" rel="noopener noreferrer">
+          <img src="assets/images/dragon-tale.png" alt="" class="showcase-cta-icon" loading="lazy">
+          <span class="proj-genre">Trifecta Studios</span>
+          <span class="showcase-title">Dragon Tale: RPG Survival</span>
+          <span class="showcase-desc">See it all running in the game.</span>
+          <span class="showcase-cta-btn">Play on Google Play <span aria-hidden="true">›</span></span>
+        </a>
 
       </div>
     </div>
