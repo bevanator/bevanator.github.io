@@ -31,7 +31,7 @@ Stack: Pure HTML + CSS + Vanilla JS + Three.js (CDN). No React, no build tools.
 ## Content
 Owner: Rimon Akhter
 Role: Senior Game & VR Developer, 7+ years experience
-Current job: VR Developer @ Vinacts (clients: Samsung, Hyundai)
+Current jobs: Principal Software Engineer @ Trifecta Studios (30+ titles); VR Developer @ Vinacts (clients: Samsung, Hyundai)
 Email: rimona.bevan@gmail.com
 GitHub: https://github.com/bevanator
 LinkedIn: https://linkedin.com/in/rimon-akhter
@@ -42,7 +42,7 @@ itch.io: https://rimonakhter.itch.io
 1. Nav — "Rimon Akhter" text logo, links: About / Experience / Work / Contact
 2. Hero — "Game & / VR Developer" large heading, Three.js wireframe bg
 3. About — two-column: bio + stats grid + skill pills
-4. Experience — accordion timeline (Vinacts, Technomagic, Thunder Games, Battery Low)
+4. Experience — accordion timeline (Trifecta Studios, Vinacts, Technomagic, Thunder Games, Battery Low)
 5. Work — filterable image grid (All / Games / Mechanics / XR), 28 cards
 6. Contact — email CTA + social links
 7. Footer
