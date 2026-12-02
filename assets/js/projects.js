@@ -10,6 +10,26 @@ var PROJECTS = {
   /* ── Games ──────────────────────────────────────────────────── */
   games: [
     {
+      slug: 'hull-busters',
+      title: 'Hull Busters: Ship Wars',
+      genre: 'Strategy',
+      studio: 'Trifecta Studios',
+      desc: 'Aim, fire and blast enemy ships apart in turn-based pirate battles.',
+      thumbnail: 'assets/images/hull-busters.png',
+      primaryUrl: 'https://play.google.com/store/apps/details?id=com.tsl.hullbusters',
+      primaryLabel: 'Play Store'
+    },
+    {
+      slug: 'dragon-tale',
+      title: 'Dragon Tale: RPG Survival',
+      genre: 'RPG / Survival',
+      studio: 'Trifecta Studios',
+      desc: 'Hunt, grow and upgrade your baby dragon on a quest to rescue its mother.',
+      thumbnail: 'assets/images/dragon-tale.png',
+      primaryUrl: 'https://play.google.com/store/apps/details?id=com.tsl.dragontale',
+      primaryLabel: 'Play Store'
+    },
+    {
       slug: 'card-flip-3d',
       title: 'Card Flip 3D',
       genre: 'Hyper-Casual',
@@ -67,26 +87,6 @@ var PROJECTS = {
       desc: 'Endless runner where you play as a Slinky toy, stretching and coiling through obstacle courses.',
       thumbnail: 'assets/images/slinky-run.png',
       primaryUrl: 'https://play.google.com/store/apps/details?id=com.trifectastudios.slinkyrun',
-      primaryLabel: 'Play Store'
-    },
-    {
-      slug: 'hull-busters',
-      title: 'Hull Busters: Ship Wars',
-      genre: 'Strategy',
-      studio: 'Trifecta Studios',
-      desc: 'Aim, fire and blast enemy ships apart in turn-based pirate battles.',
-      thumbnail: 'assets/images/hull-busters.png',
-      primaryUrl: 'https://play.google.com/store/apps/details?id=com.tsl.hullbusters',
-      primaryLabel: 'Play Store'
-    },
-    {
-      slug: 'dragon-tale',
-      title: 'Dragon Tale: RPG Survival',
-      genre: 'RPG / Survival',
-      studio: 'Trifecta Studios',
-      desc: 'Hunt, grow and upgrade your baby dragon on a quest to rescue its mother.',
-      thumbnail: 'assets/images/dragon-tale.png',
-      primaryUrl: 'https://play.google.com/store/apps/details?id=com.tsl.dragontale',
       primaryLabel: 'Play Store'
     },
     {
