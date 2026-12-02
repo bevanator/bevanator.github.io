@@ -39,13 +39,14 @@ Twitter: https://x.com/rimon_bevan
 itch.io: https://rimonakhter.itch.io
 
 ## index.html Sections (in order)
-1. Nav — "Rimon Akhter" text logo, links: About / Experience / Work / Contact
+1. Nav — "Rimon Akhter" text logo, links: About / Experience / Showcase / Work / Contact
 2. Hero — "Game & / VR Developer" large heading, Three.js wireframe bg
 3. About — two-column: bio + stats grid + skill pills
 4. Experience — accordion timeline (Trifecta Studios, Vinacts, Technomagic, Thunder Games, Battery Low)
-5. Work — filterable image grid (All / Games / Mechanics / XR), 28 cards
-6. Contact — email CTA + social links
-7. Footer
+5. Showcase ("Under the Hood") — looping MP4 clips of systems (assets/videos/), play only when on screen
+6. Work — filterable image grid (All / Games / Mechanics / XR), 28 cards
+7. Contact — email CTA + social links
+8. Footer
 
 ## Work Card Link Mapping
 - External (new tab): Mini Strike (itch.io), Ghost Buster AR (itch.io), Under The Rooftop (undertherooftop.com)
